@@ -1,0 +1,9 @@
+/* Aurora Vale stage: full-window canvas, no page chrome, dark letterbox. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #0b1026; }
+#stage { position: fixed; inset: 0; }
+#game-canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+#fallback {
+  position: absolute; inset: auto 0 12px 0; text-align: center;
+  color: #ffd9a0; font: 14px/1.4 system-ui, sans-serif; pointer-events: none;
+}
